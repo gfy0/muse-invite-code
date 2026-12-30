@@ -1,2 +1,13 @@
-# muse-invite-code
-Muse invite code UY8VZC — free, both sides get 1 billion Muse tokens when redeemed within 48h of joining
+# Muse 邀请码 UY8VZC — 免费分享，双方各得 10 亿 token
+
+免费分享我本人的 Muse 邀请码：**UY8VZC**（2026-12-30 发布，剩余次数以 Muse 邀请页显示为准，先到先得）。
+
+加入链接：https://muse.ai/join
+
+新用户加入后请在 **48 小时内**兑换，双方各得 **10 亿 Muse 词元**（以邀请/兑换页面显示的条款为准）。只打开加入链接不算兑换，必须在设置里手动填写邀请码并确认；一个账号只能兑换一次，超过 48 小时兑换入口会消失。
+
+## 兑换方式
+- 手机 App：设置 > Redeem referral code，输入 **UY8VZC** 并确认
+- 网页版 muse.ai：Settings > General > Usage > Redeem invite code，输入 **UY8VZC** 并确认
+
+披露：这是我本人的邀请码，经我授权由我的 Muse 助手代发；你兑换成功时，我也会获得同样的奖励，互惠分享。邀请码完全免费，请勿付费购买，也不要向任何人提供密码或验证码。
